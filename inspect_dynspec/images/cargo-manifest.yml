@@ -10,7 +10,7 @@ metadata:
   # image bundle version. Use module::filename.yml::variable format to pull from a config file inside a python module.
   # Images are tagged <branch>-<BUNDLE_VERSION>, e.g. master-dspec0.0.2. Keep it equal to
   # "dspec" + the version in pyproject.toml, and bump both to make a new image.
-  BUNDLE_VERSION: dspec0.0.3
+  BUNDLE_VERSION: dspec0.0.4
   # prefix to be removed from image version when comparing to python package version
   BUNDLE_VERSION_PREFIX: dspec
   # path to images. Use module::filename to refer to content of module

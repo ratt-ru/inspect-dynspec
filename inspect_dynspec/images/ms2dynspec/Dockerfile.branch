@@ -49,7 +49,7 @@ RUN python -m pip install --no-cache-dir "meqtrees-cattery"
 # whose 0.5.14 renamed CORRECTED_DATA/MODEL_DATA; jax runs the RIMS kernels. All three are
 # pinned to the versions RIMS was tested with.
 RUN python -m pip install --no-cache-dir \
-    "git+https://github.com/saopicc/RIMS.git@3f4b9c204747a57295f1fb126911b16acaea9dd8" \
+    "git+https://github.com/saopicc/RIMS.git@083bcb6b250c73a22d126bae4746a488765a37af" \
     "xarray-ms==0.5.14" "arcae==0.5.9" "jax==0.11.2" "jaxlib==0.11.2"
 
 # set XDG cache (normally at ~/.cache)
